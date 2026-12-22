@@ -1491,3 +1491,6 @@ pre:has(code.language-mermaid) {
 @media (max-width: 768px) {
     .learning-path .path-step .step-content::after { background-size: 720px 100%; background-position: left bottom; }
 }
+@media (max-width: 768px) {
+    .hero-wave { background-size: 587px 100%; background-repeat: repeat-x; background-position: left bottom; }
+}

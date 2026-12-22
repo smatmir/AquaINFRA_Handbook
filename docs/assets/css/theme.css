@@ -1488,3 +1488,6 @@ pre:has(code.language-mermaid) {
 /* Home page boxes: hero-wave blue badges + three-wave strip along the bottom */
 .learning-path .path-step .step-content { position: relative; overflow: hidden; padding-bottom: 2.6rem; }
 .learning-path .path-step .step-content::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 28px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 30' preserveAspectRatio='none'%3E%3Cpath d='M0 8 q45 -8 90 0 t90 0 q45 -8 90 0 t90 0 q45 -8 90 0 t90 0 q45 -8 90 0 t90 0 V30 H0 Z' fill='%236296CB'/%3E%3Cpath d='M0 15 q30 -8 60 0 t60 0 q30 -8 60 0 t60 0 q30 -8 60 0 t60 0 q30 -8 60 0 t60 0 q30 -8 60 0 t60 0 q30 -8 60 0 t60 0 V30 H0 Z' fill='%233579BC'/%3E%3Cpath d='M0 22 q22.5 -7 45 0 t45 0 q22.5 -7 45 0 t45 0 q22.5 -7 45 0 t45 0 q22.5 -7 45 0 t45 0 q22.5 -7 45 0 t45 0 q22.5 -7 45 0 t45 0 q22.5 -7 45 0 t45 0 q22.5 -7 45 0 t45 0 V30 H0 Z' fill='%231462B1'/%3E%3C/svg%3E") no-repeat bottom / 100% 100%; }
+@media (max-width: 768px) {
+    .learning-path .path-step .step-content::after { background-size: 720px 100%; background-position: left bottom; }
+}

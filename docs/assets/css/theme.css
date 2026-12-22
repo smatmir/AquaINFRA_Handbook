@@ -1484,3 +1484,11 @@ pre:has(code.language-mermaid) {
         font-size: 18px;
     }
 }
+
+/* Home page boxes: hero-wave blue badges + three-wave strip along the bottom */
+.learning-path .path-step:nth-child(1) { --wave-box: #1462B1; }
+.learning-path .path-step:nth-child(2) { --wave-box: #3579BC; }
+.learning-path .path-step:nth-child(3) { --wave-box: #6296CB; }
+.learning-path .path-step .step-marker { background: var(--wave-box); color: #fff; }
+.learning-path .path-step .step-content { position: relative; overflow: hidden; padding-bottom: 2.6rem; }
+.learning-path .path-step .step-content::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 28px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 30' preserveAspectRatio='none'%3E%3Cpath d='M0 8 q45 -8 90 0 t90 0 q45 -8 90 0 t90 0 q45 -8 90 0 t90 0 q45 -8 90 0 t90 0 V30 H0 Z' fill='%236296CB'/%3E%3Cpath d='M0 15 q30 -8 60 0 t60 0 q30 -8 60 0 t60 0 q30 -8 60 0 t60 0 q30 -8 60 0 t60 0 q30 -8 60 0 t60 0 q30 -8 60 0 t60 0 V30 H0 Z' fill='%233579BC'/%3E%3Cpath d='M0 22 q22.5 -7 45 0 t45 0 q22.5 -7 45 0 t45 0 q22.5 -7 45 0 t45 0 q22.5 -7 45 0 t45 0 q22.5 -7 45 0 t45 0 q22.5 -7 45 0 t45 0 q22.5 -7 45 0 t45 0 q22.5 -7 45 0 t45 0 V30 H0 Z' fill='%231462B1'/%3E%3C/svg%3E") no-repeat bottom / 100% 100%; }
